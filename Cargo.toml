@@ -39,3 +39,6 @@ http = "1.6.0"
 http-body-util = "0.1.5"
 hyper = { version = "1.13.0", features = ["client"] }
 tower = "0.5.3"
+
+[profile.release]
+trim-paths = "object"

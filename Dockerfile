@@ -3,6 +3,7 @@ FROM rust:1-bookworm@sha256:49b7b30d7c9511319995d1d5f6ad7a1859588064d6d8cb67dac4
 WORKDIR /src
 
 COPY Cargo.toml Cargo.lock ./
+COPY rust-toolchain.toml ./
 COPY src ./src
 COPY assets ./assets
 
